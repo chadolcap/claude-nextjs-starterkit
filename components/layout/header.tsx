@@ -22,15 +22,15 @@ const navItems = [
 export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="mx-auto flex h-14 max-w-7xl items-center px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="mr-6 flex items-center gap-2 font-semibold">
+      <div className="mx-auto grid h-14 max-w-7xl grid-cols-3 items-center px-4 sm:px-6 lg:px-8">
+        <Link href="/" className="flex items-center gap-2 font-semibold">
           <div className="flex size-6 items-center justify-center rounded-md bg-primary text-primary-foreground text-xs font-bold">
             S
           </div>
           <span className="hidden sm:inline-block">StarterKit</span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-1 flex-1">
+        <nav className="hidden md:flex items-center justify-center gap-1">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -42,7 +42,7 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2 ml-auto">
+        <div className="flex items-center gap-2 justify-end">
           <ThemeToggle />
 
           <Sheet>
