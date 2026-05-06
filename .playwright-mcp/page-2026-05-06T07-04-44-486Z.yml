@@ -1,0 +1,24 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 로그인
+      - generic [ref=e6]: 계정에 로그인하여 시작하세요
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e10]: 이메일
+          - textbox "이메일" [ref=e11]:
+            - /placeholder: your@email.com
+        - generic [ref=e12]:
+          - generic [ref=e13]: 비밀번호
+          - textbox "비밀번호" [ref=e14]:
+            - /placeholder: ••••••••
+        - button "로그인하기" [ref=e15]
+      - generic [ref=e18]: 또는
+      - link "회원가입" [ref=e20] [cursor=pointer]:
+        - /url: /signup
+        - button "회원가입" [ref=e21]
+      - link "비밀번호를 잊으셨나요?" [ref=e23] [cursor=pointer]:
+        - /url: /forgot-password
+  - button "Open Next.js Dev Tools" [ref=e29] [cursor=pointer]:
+    - img [ref=e30]
